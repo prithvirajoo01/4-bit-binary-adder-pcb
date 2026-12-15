@@ -85,11 +85,13 @@ All the required logic functions are constructed using NAND gates.
 4-bit-binary-adder-pcb/
 │
 ├── files/
+│   ├── ADDER4.kicad_sch
+│   ├── ALU.kicad_wks
+│   ├── ALUCORE.kicad_sch
 │   ├── ALUT.kicad_pcb
+│   ├── ALUT.kicad_prl
 │   ├── ALUT.kicad_pro
 │   ├── ALUT.kicad_sch
-│   ├── ADDER4.kicad_sch
-│   ├── ALUCORE.kicad_sch
 │   ├── FA.kicad_sch
 │   └── HA.kicad_sch
 │
