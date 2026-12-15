@@ -1,0 +1,81 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4688c82a-fab5-4c07-8288-3af7011dddf2")
+	(paper "A4")
+	(title_block
+		(title "ALUT")
+		(company "SILIGENCE")
+	)
+	(lib_symbols)
+	(sheet
+		(at 130.81 72.39)
+		(size 41.91 41.91)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1c91b7f1-4139-4282-b6e4-7c69a2878575")
+		(property "Sheetname" "ALUCORE"
+			(at 130.81 71.6784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ALUCORE.kicad_sch"
+			(at 130.81 114.8846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "alutlayout.kicad_wks")
+			(type worksheet)
+			(data |KLUv/WAcBZ0OADbXRyAwsRsMQjfpTfP+GImrO1QK5bk6rBtF5ewWIGngoAWoEj8APAA7AM2Ux2jG
+				K82kCSP7hnKv8Y+eB9ou71zDji/yrn2KeSTbHl/71fXqk+iBpEGMMSBbcrWUu46JHoizZCJYdVFL
+				FJRnrF7srfjxV9c0e3U3lCwZqy5lN5wiT4MJTh35b/Xce+xaVf/yq9l/a232KRN6O3Klk1tpkZd4
+				Js0IA/S5S2VKjoVOTm7L6hiInmolkadkzm4vPn6Nv/WzA1NyT0jqNPeqlL/yzbmv12uvz7i5n+Wy
+				mcWePX32kARJMfC4q9WmWQOWWYsbCiKEUXAsGgYOYDKCKjiowwHxeHfKY8AdI0vZLWFHnnDqzkFB
+				JSgOgAnUvbe7/tUv7iQBSiBgROSMWR1pJ1y+dfKF+L9CtfgjkfV0OLK1D1Ead7CHQDM6QSOA0wzY
+				16U7HiEVMJMEiYpiFZwASTTo5VHWJ8KHLqCBKpuE71qIx5ZYGmGMJC56NI+MT5xywIsEXXIAg2Xv
+				exPDtwZUmaNEuFJy2w2yNgLHcUV6FF4BIwb5Zc+8uQOKkdt6QXE9eMGSJM5N7bqULRK0SQDQoxS7
+				cSJhvFQtAUuq+ELcYI9XdQhmfKw9|
+			)
+			(checksum "E3042C2BCD107F261868270D79F8EDD8")
+		)
+	)
+)

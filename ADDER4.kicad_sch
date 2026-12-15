@@ -1,0 +1,4117 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "9be150b8-cb0d-4514-a4dd-5ad693488ce7")
+	(paper "A4")
+	(title_block
+		(title "ADDER4")
+	)
+	(lib_symbols
+		(symbol "74xx:74HC00"
+			(body_styles demorgan)
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "74HC00"
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "quad 2-input NAND gate"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "HCMOS nand 2-input"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "DIP*W7.62mm* SO14*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "74HC00_1_1"
+				(arc
+					(start 0 3.81)
+					(mid 3.7934 0)
+					(end 0 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 3.81) (xy -3.81 3.81) (xy -3.81 -3.81) (xy 0 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output inverted
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "74HC00_1_2"
+				(arc
+					(start -3.81 3.81)
+					(mid -2.589 0)
+					(end -3.81 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy -0.635 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -3.81) (xy -0.635 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(arc
+					(start 3.81 0)
+					(mid 2.1855 -2.584)
+					(end -0.6096 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(arc
+					(start -0.6096 3.81)
+					(mid 2.1928 2.5924)
+					(end 3.81 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 3.81) (xy -3.81 3.81) (xy -3.81 3.81) (xy -3.556 3.4036) (xy -3.0226 2.2606) (xy -2.6924 1.0414)
+						(xy -2.6162 -0.254) (xy -2.7686 -1.4986) (xy -3.175 -2.7178) (xy -3.81 -3.81) (xy -3.81 -3.81)
+						(xy -0.635 -3.81)
+					)
+					(stroke
+						(width -25.4)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input inverted
+					(at -7.62 2.54 0)
+					(length 4.318)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input inverted
+					(at -7.62 -2.54 0)
+					(length 4.318)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "74HC00_2_1"
+				(arc
+					(start 0 3.81)
+					(mid 3.7934 0)
+					(end 0 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 3.81) (xy -3.81 3.81) (xy -3.81 -3.81) (xy 0 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output inverted
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "74HC00_2_2"
+				(arc
+					(start -3.81 3.81)
+					(mid -2.589 0)
+					(end -3.81 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy -0.635 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -3.81) (xy -0.635 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(arc
+					(start 3.81 0)
+					(mid 2.1855 -2.584)
+					(end -0.6096 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(arc
+					(start -0.6096 3.81)
+					(mid 2.1928 2.5924)
+					(end 3.81 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 3.81) (xy -3.81 3.81) (xy -3.81 3.81) (xy -3.556 3.4036) (xy -3.0226 2.2606) (xy -2.6924 1.0414)
+						(xy -2.6162 -0.254) (xy -2.7686 -1.4986) (xy -3.175 -2.7178) (xy -3.81 -3.81) (xy -3.81 -3.81)
+						(xy -0.635 -3.81)
+					)
+					(stroke
+						(width -25.4)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input inverted
+					(at -7.62 2.54 0)
+					(length 4.318)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input inverted
+					(at -7.62 -2.54 0)
+					(length 4.318)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "74HC00_3_1"
+				(arc
+					(start 0 3.81)
+					(mid 3.7934 0)
+					(end 0 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 3.81) (xy -3.81 3.81) (xy -3.81 -3.81) (xy 0 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin output inverted
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "74HC00_3_2"
+				(arc
+					(start -3.81 3.81)
+					(mid -2.589 0)
+					(end -3.81 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy -0.635 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -3.81) (xy -0.635 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(arc
+					(start 3.81 0)
+					(mid 2.1855 -2.584)
+					(end -0.6096 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(arc
+					(start -0.6096 3.81)
+					(mid 2.1928 2.5924)
+					(end 3.81 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 3.81) (xy -3.81 3.81) (xy -3.81 3.81) (xy -3.556 3.4036) (xy -3.0226 2.2606) (xy -2.6924 1.0414)
+						(xy -2.6162 -0.254) (xy -2.7686 -1.4986) (xy -3.175 -2.7178) (xy -3.81 -3.81) (xy -3.81 -3.81)
+						(xy -0.635 -3.81)
+					)
+					(stroke
+						(width -25.4)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input inverted
+					(at -7.62 2.54 0)
+					(length 4.318)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input inverted
+					(at -7.62 -2.54 0)
+					(length 4.318)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "74HC00_4_1"
+				(arc
+					(start 0 3.81)
+					(mid 3.7934 0)
+					(end 0 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 3.81) (xy -3.81 3.81) (xy -3.81 -3.81) (xy 0 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin output inverted
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "74HC00_4_2"
+				(arc
+					(start -3.81 3.81)
+					(mid -2.589 0)
+					(end -3.81 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy -0.635 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -3.81) (xy -0.635 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(arc
+					(start 3.81 0)
+					(mid 2.1855 -2.584)
+					(end -0.6096 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(arc
+					(start -0.6096 3.81)
+					(mid 2.1928 2.5924)
+					(end 3.81 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 3.81) (xy -3.81 3.81) (xy -3.81 3.81) (xy -3.556 3.4036) (xy -3.0226 2.2606) (xy -2.6924 1.0414)
+						(xy -2.6162 -0.254) (xy -2.7686 -1.4986) (xy -3.175 -2.7178) (xy -3.81 -3.81) (xy -3.81 -3.81)
+						(xy -0.635 -3.81)
+					)
+					(stroke
+						(width -25.4)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input inverted
+					(at -7.62 2.54 0)
+					(length 4.318)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input inverted
+					(at -7.62 -2.54 0)
+					(length 4.318)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "74HC00_5_0"
+				(pin power_in line
+					(at 0 -12.7 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 12.7 270)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "74HC00_5_1"
+				(rectangle
+					(start -5.08 7.62)
+					(end 5.08 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 100.33 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0051801a-cafc-47bf-86a2-8e906da26f46")
+	)
+	(junction
+		(at 78.74 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "01eeec1a-59b3-4ac3-989e-26b6c8e4c7fa")
+	)
+	(junction
+		(at 100.33 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "05f89259-f97b-4427-8580-24e79f8252c6")
+	)
+	(junction
+		(at 140.97 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "192d94b8-27ec-4d16-96fc-208c2ebe836d")
+	)
+	(junction
+		(at 121.92 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1aa1e5e6-7bdd-4093-a2e0-7cc33002a42b")
+	)
+	(junction
+		(at 100.33 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1f6675ae-897a-492f-943f-343a0e512b21")
+	)
+	(junction
+		(at 148.59 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3bdecc3b-3e3d-4362-919f-53481903ed71")
+	)
+	(junction
+		(at 121.92 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "407a96db-c56c-4b0f-9a30-9d84637aa09b")
+	)
+	(junction
+		(at 100.33 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "44cc0496-965d-4bf1-90b5-49d1e68c96c3")
+	)
+	(junction
+		(at 121.92 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4e6c116c-558a-4c77-8d51-8e44db2e5252")
+	)
+	(junction
+		(at 78.74 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "532876e0-2606-4d0b-9f4b-f5b4b5275001")
+	)
+	(junction
+		(at 121.92 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5569d9d3-7a72-4878-9530-9dfc897b7df5")
+	)
+	(junction
+		(at 100.33 138.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "654b6449-f596-44c6-8543-b79ba642a327")
+	)
+	(junction
+		(at 140.97 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7e60e298-a0c5-454f-9f2f-8404273af7fb")
+	)
+	(junction
+		(at 78.74 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81d08466-6c79-403a-84dd-a6e8f2254170")
+	)
+	(junction
+		(at 78.74 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "84677db5-b038-4bac-8ba1-77f5f45f192d")
+	)
+	(junction
+		(at 148.59 138.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "85de53df-406a-42ef-91d8-dc085a5abed5")
+	)
+	(junction
+		(at 78.74 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8795175b-8ff3-46db-9647-f0fb4db440ca")
+	)
+	(junction
+		(at 121.92 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8b52182f-8581-4798-8b75-ce5bae329c1b")
+	)
+	(junction
+		(at 148.59 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8d8ac43b-1421-4206-97d4-8f099c0ef689")
+	)
+	(junction
+		(at 78.74 138.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f7d34be-0cb8-4001-993d-66d073052a7c")
+	)
+	(junction
+		(at 78.74 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "91b94191-5e68-4217-a7fb-fbc51b63f6ab")
+	)
+	(junction
+		(at 148.59 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9e75d195-5035-406e-bfcd-2fb6e0d91083")
+	)
+	(junction
+		(at 121.92 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb1ec866-0a24-46cf-a386-c5f09ee28ed2")
+	)
+	(junction
+		(at 78.74 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c06891ed-6d96-4153-b7a2-26a94a0761b8")
+	)
+	(junction
+		(at 100.33 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d19e41e4-35c4-4227-9d58-7d30106090ba")
+	)
+	(junction
+		(at 121.92 138.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d887e81e-9dae-4c1c-aa7a-1d6f1fe09d42")
+	)
+	(junction
+		(at 100.33 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db02a3e1-b2b9-470d-8b97-264ca8a472a5")
+	)
+	(junction
+		(at 100.33 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e99877d1-f0ac-4e28-a7ea-04f1721a3eb8")
+	)
+	(junction
+		(at 121.92 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f82a4fd0-e950-40dc-b08d-d3b76d6dad19")
+	)
+	(wire
+		(pts
+			(xy 200.66 105.41) (xy 205.74 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06d20025-2357-48f4-a78f-6e6810a52a7f")
+	)
+	(wire
+		(pts
+			(xy 185.42 105.41) (xy 185.42 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0adb489d-52aa-407f-904a-8eb09df2a19d")
+	)
+	(wire
+		(pts
+			(xy 55.88 39.37) (xy 78.74 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c521c01-bb48-4c43-9a6d-376880ed1704")
+	)
+	(wire
+		(pts
+			(xy 55.88 64.77) (xy 78.74 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cb8fbd5-5d30-4245-ab85-95df3343e657")
+	)
+	(wire
+		(pts
+			(xy 226.06 100.33) (xy 227.33 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f4c475f-3d26-4c6d-a6b7-6d2ba87de2c1")
+	)
+	(wire
+		(pts
+			(xy 140.97 113.03) (xy 121.92 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11a64fc2-3c0c-4177-8cbe-513eca9c7be7")
+	)
+	(wire
+		(pts
+			(xy 55.88 113.03) (xy 78.74 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12e9337a-d08b-4580-a081-7ac9d0cd0199")
+	)
+	(wire
+		(pts
+			(xy 100.33 138.43) (xy 121.92 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17a3e800-f065-4348-86c4-f3dd7eb16437")
+	)
+	(wire
+		(pts
+			(xy 177.8 105.41) (xy 185.42 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "200f4130-ec3e-4c78-aba8-a13c9f199c53")
+	)
+	(wire
+		(pts
+			(xy 121.92 138.43) (xy 148.59 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20509158-7c3a-4cc1-aff4-b1fb3aeee580")
+	)
+	(wire
+		(pts
+			(xy 78.74 113.03) (xy 100.33 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "283bb645-c5b5-4e0c-8a6e-202907c78360")
+	)
+	(wire
+		(pts
+			(xy 78.74 64.77) (xy 100.33 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bfc4d57-472f-4ec1-b6ef-84c18599af19")
+	)
+	(wire
+		(pts
+			(xy 78.74 147.32) (xy 100.33 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40d67591-16d0-4fa0-ab73-f945aac2e389")
+	)
+	(wire
+		(pts
+			(xy 78.74 138.43) (xy 100.33 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44bf4326-74c7-4490-950f-a1f009fdd3c4")
+	)
+	(wire
+		(pts
+			(xy 78.74 78.74) (xy 100.33 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "454cfb1a-9c1b-4b18-b165-a2e226dd1515")
+	)
+	(wire
+		(pts
+			(xy 222.25 105.41) (xy 226.06 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4efe038c-224b-453e-8d56-9a65d3467ee8")
+	)
+	(wire
+		(pts
+			(xy 100.33 104.14) (xy 121.92 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5459a1ba-1e4e-4312-a9ac-4ccc2f6e18e4")
+	)
+	(wire
+		(pts
+			(xy 121.92 172.72) (xy 148.59 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "575b0b2a-7e75-4d1e-ad1e-b1a62b9d0629")
+	)
+	(wire
+		(pts
+			(xy 205.74 105.41) (xy 205.74 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5779a0b3-54fc-4c56-9bb3-d211525715bf")
+	)
+	(wire
+		(pts
+			(xy 148.59 100.33) (xy 165.1 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61c81301-31a7-413d-bd11-8bc22bceea3c")
+	)
+	(wire
+		(pts
+			(xy 185.42 100.33) (xy 187.96 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68bfe420-7674-45e6-8ca1-7a64dfdeaadf")
+	)
+	(wire
+		(pts
+			(xy 121.92 39.37) (xy 140.97 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fda37d5-202b-42b6-98ef-9978d1f746c2")
+	)
+	(wire
+		(pts
+			(xy 78.74 172.72) (xy 100.33 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "814c76cd-2f83-41e2-bf6d-d521d6ff4dd0")
+	)
+	(wire
+		(pts
+			(xy 148.59 64.77) (xy 148.59 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84d3b49c-ffa5-4163-a5cd-9edc09483f98")
+	)
+	(wire
+		(pts
+			(xy 100.33 147.32) (xy 121.92 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "874914c2-62ef-4c46-a214-34c5dd1d481e")
+	)
+	(wire
+		(pts
+			(xy 100.33 172.72) (xy 121.92 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "890e7ddf-eb93-4122-a376-e2512e7cee3f")
+	)
+	(wire
+		(pts
+			(xy 55.88 104.14) (xy 78.74 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e7835da-0abc-4361-b07c-037b048c131a")
+	)
+	(wire
+		(pts
+			(xy 148.59 100.33) (xy 148.59 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9188a846-2d9e-4794-8d59-a84947c8edbc")
+	)
+	(wire
+		(pts
+			(xy 121.92 104.14) (xy 148.59 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9739b48b-507e-4298-841e-0056acdc8766")
+	)
+	(wire
+		(pts
+			(xy 140.97 147.32) (xy 121.92 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99679d7d-037b-4bac-873c-ed1bdb64b895")
+	)
+	(wire
+		(pts
+			(xy 140.97 113.03) (xy 140.97 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9df9df1c-94e0-4057-ae33-406e39f0bc15")
+	)
+	(wire
+		(pts
+			(xy 78.74 104.14) (xy 100.33 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abd2a114-7e8c-4dd2-944e-4c4bb99e7922")
+	)
+	(wire
+		(pts
+			(xy 205.74 100.33) (xy 209.55 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acb45743-50b3-4580-bc01-eafc2ee76008")
+	)
+	(wire
+		(pts
+			(xy 100.33 113.03) (xy 121.92 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b33b049f-bae7-4505-bb06-2e41de5a8cfa")
+	)
+	(wire
+		(pts
+			(xy 55.88 172.72) (xy 78.74 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bddcf573-2b32-415a-847e-d1d3ffcb3450")
+	)
+	(wire
+		(pts
+			(xy 55.88 138.43) (xy 78.74 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c388f302-dde4-4161-aa19-d0f2b1d12b46")
+	)
+	(wire
+		(pts
+			(xy 140.97 78.74) (xy 121.92 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbcb8915-d922-4961-ae45-2778c764247b")
+	)
+	(wire
+		(pts
+			(xy 78.74 39.37) (xy 100.33 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cedc8fb1-9245-41a7-8fbd-c77c51b55c34")
+	)
+	(wire
+		(pts
+			(xy 140.97 39.37) (xy 140.97 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0821865-a7a2-4446-9c5c-50b75e4632f3")
+	)
+	(wire
+		(pts
+			(xy 100.33 39.37) (xy 121.92 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0b98309-a3d9-4ef3-822c-ad1f18fbdf28")
+	)
+	(wire
+		(pts
+			(xy 226.06 105.41) (xy 226.06 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4426acd-c6fc-4069-8650-75f8e9910701")
+	)
+	(wire
+		(pts
+			(xy 55.88 147.32) (xy 78.74 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5371bab-8edf-498c-93aa-b4f9d6595114")
+	)
+	(wire
+		(pts
+			(xy 148.59 104.14) (xy 148.59 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d75c2f9a-ebc9-4028-8059-1a777e71f38f")
+	)
+	(wire
+		(pts
+			(xy 148.59 138.43) (xy 148.59 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7ab8edc-6168-452d-863e-a52e04e21b52")
+	)
+	(wire
+		(pts
+			(xy 55.88 78.74) (xy 78.74 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db93c650-5440-4960-8b65-e5ffd91c49a8")
+	)
+	(wire
+		(pts
+			(xy 121.92 64.77) (xy 148.59 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "deb337a2-2275-4d1b-9c49-a3443e5c3d5d")
+	)
+	(wire
+		(pts
+			(xy 100.33 78.74) (xy 121.92 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dff03db9-491c-44b2-8692-038246026f9b")
+	)
+	(wire
+		(pts
+			(xy 100.33 64.77) (xy 121.92 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e38db839-c916-48da-a4ee-c0f3f5548555")
+	)
+	(wire
+		(pts
+			(xy 140.97 78.74) (xy 140.97 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e76fddc7-3edd-45dc-ae0c-f0268692403e")
+	)
+	(wire
+		(pts
+			(xy 148.59 64.77) (xy 148.59 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd8b0b47-97b7-44fe-9f89-002f7d16e27c")
+	)
+	(hierarchical_label "S0"
+		(shape input)
+		(at 177.8 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4f391bf6-85da-42f0-85d2-36e00375462f")
+	)
+	(hierarchical_label "Vcc"
+		(shape input)
+		(at 140.97 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "532e80dd-7302-4536-b4bf-edb803c22eec")
+	)
+	(hierarchical_label "A3"
+		(shape input)
+		(at 227.33 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "58d2790f-568c-4a39-8504-3543912ecc08")
+	)
+	(hierarchical_label "S3"
+		(shape input)
+		(at 240.03 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5c427791-6781-45a1-a2b7-1a46ee65bd88")
+	)
+	(hierarchical_label "S4"
+		(shape input)
+		(at 240.03 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5f4e3776-e4ab-476d-b5ae-de67222f6e55")
+	)
+	(hierarchical_label "A1"
+		(shape input)
+		(at 187.96 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6783efb4-e19f-4923-9a05-29f05f439500")
+	)
+	(hierarchical_label "B1"
+		(shape input)
+		(at 187.96 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7143e376-1a06-4806-9ba7-3106d0473fd1")
+	)
+	(hierarchical_label "B3"
+		(shape input)
+		(at 227.33 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "888d8d2e-cdc5-44d3-9d62-fcedd0720256")
+	)
+	(hierarchical_label "B0"
+		(shape input)
+		(at 165.1 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "be5502a5-cc37-49be-bce4-bff8511b1739")
+	)
+	(hierarchical_label "S2"
+		(shape input)
+		(at 222.25 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c6a51007-5453-40e4-a150-be359ff72a86")
+	)
+	(hierarchical_label "A0"
+		(shape input)
+		(at 165.1 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d98b2d16-a75c-4f41-83d0-7e912fa0dd68")
+	)
+	(hierarchical_label "S1"
+		(shape input)
+		(at 200.66 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dc8e23bd-740c-423b-ae09-4f5917476d54")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 148.59 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ec38de62-d330-4066-994b-58ddb7da886c")
+	)
+	(hierarchical_label "A2"
+		(shape input)
+		(at 209.55 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ed4f1169-672a-4abf-80a0-2a3124f0c11c")
+	)
+	(hierarchical_label "B2"
+		(shape input)
+		(at 209.55 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fb3555e4-17d4-4b37-a0ab-f58f8d5ba7ee")
+	)
+	(symbol
+		(lib_id "74xx:74HC00")
+		(at 55.88 52.07 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4cd9c175-e23e-48d7-9125-b3f398e84929")
+		(property "Reference" "U1"
+			(at 62.23 50.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC00"
+			(at 62.23 53.3399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:CERDIP-14_W7.62mm_SideBrazed_LongPads_Socket"
+			(at 55.88 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
+			(at 55.88 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "quad 2-input NAND gate"
+			(at 55.88 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "13"
+			(uuid "27c4d0b3-20de-4ab1-89e1-a990b674110d")
+		)
+		(pin "14"
+			(uuid "5f9eb5be-0330-4bd9-bdbf-bf222f581429")
+		)
+		(pin "12"
+			(uuid "67e32da4-2aa9-4069-8944-a5475365a539")
+		)
+		(pin "7"
+			(uuid "a0f106d4-6be1-437f-a9a5-ddf1fca6747d")
+		)
+		(pin "11"
+			(uuid "b0cc799d-1794-47aa-b30a-e0992bbb1971")
+		)
+		(pin "1"
+			(uuid "ba427df7-ca83-4baf-8070-d8c4d46f208a")
+		)
+		(pin "2"
+			(uuid "92b45f32-df41-489c-b12c-3c23993f9e0c")
+		)
+		(pin "3"
+			(uuid "77b2cd00-d8bf-41f4-aa62-d1252f4c1826")
+		)
+		(pin "4"
+			(uuid "b1d3f0ca-b436-4f62-be0e-168e26e37110")
+		)
+		(pin "5"
+			(uuid "b54fd1c9-3f52-41db-8837-96fc5f0e2d44")
+		)
+		(pin "6"
+			(uuid "a3fa672d-ad4e-4b50-8ffe-572bc372acc7")
+		)
+		(pin "8"
+			(uuid "69d6ad00-65e5-4a53-a038-586720707af2")
+		)
+		(pin "9"
+			(uuid "dc91f374-6460-4413-bef8-248692c08430")
+		)
+		(pin "10"
+			(uuid "971ea8d0-4200-48f7-802a-a1007e6dba2a")
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2/1c91b7f1-4139-4282-b6e4-7c69a2878575/35383b9b-e79d-44f4-929b-c786dbbb92c6"
+					(reference "U1")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC00")
+		(at 100.33 125.73 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5759f750-8903-4173-923e-46160c752d89")
+		(property "Reference" "U10"
+			(at 106.68 124.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC00"
+			(at 106.68 126.9999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:CERDIP-14_W7.62mm_SideBrazed_LongPads_Socket"
+			(at 100.33 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
+			(at 100.33 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "quad 2-input NAND gate"
+			(at 100.33 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "13"
+			(uuid "27c4d0b3-20de-4ab1-89e1-a990b674110f")
+		)
+		(pin "14"
+			(uuid "497277fd-28b3-4def-9123-847652779891")
+		)
+		(pin "12"
+			(uuid "67e32da4-2aa9-4069-8944-a5475365a53b")
+		)
+		(pin "7"
+			(uuid "08165119-aca3-42fa-b5bf-dfc4c6ec698a")
+		)
+		(pin "11"
+			(uuid "b0cc799d-1794-47aa-b30a-e0992bbb1973")
+		)
+		(pin "1"
+			(uuid "ba427df7-ca83-4baf-8070-d8c4d46f208c")
+		)
+		(pin "2"
+			(uuid "92b45f32-df41-489c-b12c-3c23993f9e0e")
+		)
+		(pin "3"
+			(uuid "77b2cd00-d8bf-41f4-aa62-d1252f4c1828")
+		)
+		(pin "4"
+			(uuid "b1d3f0ca-b436-4f62-be0e-168e26e37112")
+		)
+		(pin "5"
+			(uuid "b54fd1c9-3f52-41db-8837-96fc5f0e2d46")
+		)
+		(pin "6"
+			(uuid "a3fa672d-ad4e-4b50-8ffe-572bc372acc9")
+		)
+		(pin "8"
+			(uuid "69d6ad00-65e5-4a53-a038-586720707af4")
+		)
+		(pin "9"
+			(uuid "dc91f374-6460-4413-bef8-248692c08432")
+		)
+		(pin "10"
+			(uuid "971ea8d0-4200-48f7-802a-a1007e6dba2c")
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2/1c91b7f1-4139-4282-b6e4-7c69a2878575/35383b9b-e79d-44f4-929b-c786dbbb92c6"
+					(reference "U10")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC00")
+		(at 55.88 125.73 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "688c4502-e839-4b43-964c-c1f0ad838b0f")
+		(property "Reference" "U6"
+			(at 62.23 124.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC00"
+			(at 62.23 126.9999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:CERDIP-14_W7.62mm_SideBrazed_LongPads_Socket"
+			(at 55.88 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
+			(at 55.88 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "quad 2-input NAND gate"
+			(at 55.88 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "13"
+			(uuid "27c4d0b3-20de-4ab1-89e1-a990b674110e")
+		)
+		(pin "14"
+			(uuid "90e53d09-60a5-4a86-b0de-8367aea9ae4b")
+		)
+		(pin "12"
+			(uuid "67e32da4-2aa9-4069-8944-a5475365a53a")
+		)
+		(pin "7"
+			(uuid "63f1ef7e-1378-4b72-b460-9a9bf852c3d7")
+		)
+		(pin "11"
+			(uuid "b0cc799d-1794-47aa-b30a-e0992bbb1972")
+		)
+		(pin "1"
+			(uuid "ba427df7-ca83-4baf-8070-d8c4d46f208b")
+		)
+		(pin "2"
+			(uuid "92b45f32-df41-489c-b12c-3c23993f9e0d")
+		)
+		(pin "3"
+			(uuid "77b2cd00-d8bf-41f4-aa62-d1252f4c1827")
+		)
+		(pin "4"
+			(uuid "b1d3f0ca-b436-4f62-be0e-168e26e37111")
+		)
+		(pin "5"
+			(uuid "b54fd1c9-3f52-41db-8837-96fc5f0e2d45")
+		)
+		(pin "6"
+			(uuid "a3fa672d-ad4e-4b50-8ffe-572bc372acc8")
+		)
+		(pin "8"
+			(uuid "69d6ad00-65e5-4a53-a038-586720707af3")
+		)
+		(pin "9"
+			(uuid "dc91f374-6460-4413-bef8-248692c08431")
+		)
+		(pin "10"
+			(uuid "971ea8d0-4200-48f7-802a-a1007e6dba2b")
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2/1c91b7f1-4139-4282-b6e4-7c69a2878575/35383b9b-e79d-44f4-929b-c786dbbb92c6"
+					(reference "U6")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC00")
+		(at 121.92 160.02 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ba3cd29-b9ac-4994-9f35-426922f55d64")
+		(property "Reference" "U16"
+			(at 128.27 158.7499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC00"
+			(at 128.27 161.2899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:CERDIP-14_W7.62mm_SideBrazed_LongPads_Socket"
+			(at 121.92 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
+			(at 121.92 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "quad 2-input NAND gate"
+			(at 121.92 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "13"
+			(uuid "27c4d0b3-20de-4ab1-89e1-a990b6741110")
+		)
+		(pin "14"
+			(uuid "f091e6b9-e0e4-4f7b-9ffc-5af768cd6504")
+		)
+		(pin "12"
+			(uuid "67e32da4-2aa9-4069-8944-a5475365a53c")
+		)
+		(pin "7"
+			(uuid "beb564ed-b913-431e-9449-aae2ca34fa24")
+		)
+		(pin "11"
+			(uuid "b0cc799d-1794-47aa-b30a-e0992bbb1974")
+		)
+		(pin "1"
+			(uuid "ba427df7-ca83-4baf-8070-d8c4d46f208d")
+		)
+		(pin "2"
+			(uuid "92b45f32-df41-489c-b12c-3c23993f9e0f")
+		)
+		(pin "3"
+			(uuid "77b2cd00-d8bf-41f4-aa62-d1252f4c1829")
+		)
+		(pin "4"
+			(uuid "b1d3f0ca-b436-4f62-be0e-168e26e37113")
+		)
+		(pin "5"
+			(uuid "b54fd1c9-3f52-41db-8837-96fc5f0e2d47")
+		)
+		(pin "6"
+			(uuid "a3fa672d-ad4e-4b50-8ffe-572bc372acca")
+		)
+		(pin "8"
+			(uuid "69d6ad00-65e5-4a53-a038-586720707af5")
+		)
+		(pin "9"
+			(uuid "dc91f374-6460-4413-bef8-248692c08433")
+		)
+		(pin "10"
+			(uuid "971ea8d0-4200-48f7-802a-a1007e6dba2d")
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2/1c91b7f1-4139-4282-b6e4-7c69a2878575/35383b9b-e79d-44f4-929b-c786dbbb92c6"
+					(reference "U16")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC00")
+		(at 78.74 125.73 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8be83210-8cee-4b26-8f31-2cd9c79b31a7")
+		(property "Reference" "U8"
+			(at 85.09 124.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC00"
+			(at 85.09 126.9999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:CERDIP-14_W7.62mm_SideBrazed_LongPads_Socket"
+			(at 78.74 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
+			(at 78.74 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "quad 2-input NAND gate"
+			(at 78.74 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "13"
+			(uuid "27c4d0b3-20de-4ab1-89e1-a990b674110c")
+		)
+		(pin "14"
+			(uuid "1bf9c3ba-8fc0-4205-8174-f908bf0d41c6")
+		)
+		(pin "12"
+			(uuid "67e32da4-2aa9-4069-8944-a5475365a538")
+		)
+		(pin "7"
+			(uuid "5c1a3464-2fac-4c0e-95a1-bfc9a655e0b9")
+		)
+		(pin "11"
+			(uuid "b0cc799d-1794-47aa-b30a-e0992bbb1970")
+		)
+		(pin "1"
+			(uuid "ba427df7-ca83-4baf-8070-d8c4d46f2089")
+		)
+		(pin "2"
+			(uuid "92b45f32-df41-489c-b12c-3c23993f9e0b")
+		)
+		(pin "3"
+			(uuid "77b2cd00-d8bf-41f4-aa62-d1252f4c1825")
+		)
+		(pin "4"
+			(uuid "b1d3f0ca-b436-4f62-be0e-168e26e3710f")
+		)
+		(pin "5"
+			(uuid "b54fd1c9-3f52-41db-8837-96fc5f0e2d43")
+		)
+		(pin "6"
+			(uuid "a3fa672d-ad4e-4b50-8ffe-572bc372acc6")
+		)
+		(pin "8"
+			(uuid "69d6ad00-65e5-4a53-a038-586720707af1")
+		)
+		(pin "9"
+			(uuid "dc91f374-6460-4413-bef8-248692c0842f")
+		)
+		(pin "10"
+			(uuid "971ea8d0-4200-48f7-802a-a1007e6dba29")
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2/1c91b7f1-4139-4282-b6e4-7c69a2878575/35383b9b-e79d-44f4-929b-c786dbbb92c6"
+					(reference "U8")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC00")
+		(at 100.33 160.02 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8f45d042-29c4-4ad4-bb83-a2a16e7bfbac")
+		(property "Reference" "U15"
+			(at 106.68 158.7499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC00"
+			(at 106.68 161.2899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:CERDIP-14_W7.62mm_SideBrazed_LongPads_Socket"
+			(at 100.33 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
+			(at 100.33 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "quad 2-input NAND gate"
+			(at 100.33 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "13"
+			(uuid "27c4d0b3-20de-4ab1-89e1-a990b6741111")
+		)
+		(pin "14"
+			(uuid "90d6fd10-ad71-4fe5-b747-9b7feea6bbb8")
+		)
+		(pin "12"
+			(uuid "67e32da4-2aa9-4069-8944-a5475365a53d")
+		)
+		(pin "7"
+			(uuid "cfdb9e16-b71f-456f-ba9c-6d6f699f56a1")
+		)
+		(pin "11"
+			(uuid "b0cc799d-1794-47aa-b30a-e0992bbb1975")
+		)
+		(pin "1"
+			(uuid "ba427df7-ca83-4baf-8070-d8c4d46f208e")
+		)
+		(pin "2"
+			(uuid "92b45f32-df41-489c-b12c-3c23993f9e10")
+		)
+		(pin "3"
+			(uuid "77b2cd00-d8bf-41f4-aa62-d1252f4c182a")
+		)
+		(pin "4"
+			(uuid "b1d3f0ca-b436-4f62-be0e-168e26e37114")
+		)
+		(pin "5"
+			(uuid "b54fd1c9-3f52-41db-8837-96fc5f0e2d48")
+		)
+		(pin "6"
+			(uuid "a3fa672d-ad4e-4b50-8ffe-572bc372accb")
+		)
+		(pin "8"
+			(uuid "69d6ad00-65e5-4a53-a038-586720707af6")
+		)
+		(pin "9"
+			(uuid "dc91f374-6460-4413-bef8-248692c08434")
+		)
+		(pin "10"
+			(uuid "971ea8d0-4200-48f7-802a-a1007e6dba2e")
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2/1c91b7f1-4139-4282-b6e4-7c69a2878575/35383b9b-e79d-44f4-929b-c786dbbb92c6"
+					(reference "U15")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC00")
+		(at 100.33 91.44 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "949e70e1-c829-4e2b-89ff-f087cffdfa5d")
+		(property "Reference" "U9"
+			(at 106.68 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC00"
+			(at 106.68 92.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:CERDIP-14_W7.62mm_SideBrazed_LongPads_Socket"
+			(at 100.33 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
+			(at 100.33 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "quad 2-input NAND gate"
+			(at 100.33 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "13"
+			(uuid "27c4d0b3-20de-4ab1-89e1-a990b6741112")
+		)
+		(pin "14"
+			(uuid "059181ea-e737-4b22-92ab-e8285deafe60")
+		)
+		(pin "12"
+			(uuid "67e32da4-2aa9-4069-8944-a5475365a53e")
+		)
+		(pin "7"
+			(uuid "8c4fd389-311a-44cb-a4f4-5f3282534583")
+		)
+		(pin "11"
+			(uuid "b0cc799d-1794-47aa-b30a-e0992bbb1976")
+		)
+		(pin "1"
+			(uuid "ba427df7-ca83-4baf-8070-d8c4d46f208f")
+		)
+		(pin "2"
+			(uuid "92b45f32-df41-489c-b12c-3c23993f9e11")
+		)
+		(pin "3"
+			(uuid "77b2cd00-d8bf-41f4-aa62-d1252f4c182b")
+		)
+		(pin "4"
+			(uuid "b1d3f0ca-b436-4f62-be0e-168e26e37115")
+		)
+		(pin "5"
+			(uuid "b54fd1c9-3f52-41db-8837-96fc5f0e2d49")
+		)
+		(pin "6"
+			(uuid "a3fa672d-ad4e-4b50-8ffe-572bc372accc")
+		)
+		(pin "8"
+			(uuid "69d6ad00-65e5-4a53-a038-586720707af7")
+		)
+		(pin "9"
+			(uuid "dc91f374-6460-4413-bef8-248692c08435")
+		)
+		(pin "10"
+			(uuid "971ea8d0-4200-48f7-802a-a1007e6dba2f")
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2/1c91b7f1-4139-4282-b6e4-7c69a2878575/35383b9b-e79d-44f4-929b-c786dbbb92c6"
+					(reference "U9")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC00")
+		(at 78.74 91.44 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a72589b0-0d2a-48d1-bebc-7ed2fd4c46f4")
+		(property "Reference" "U7"
+			(at 85.09 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC00"
+			(at 85.09 92.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:CERDIP-14_W7.62mm_SideBrazed_LongPads_Socket"
+			(at 78.74 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
+			(at 78.74 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "quad 2-input NAND gate"
+			(at 78.74 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "13"
+			(uuid "27c4d0b3-20de-4ab1-89e1-a990b6741113")
+		)
+		(pin "14"
+			(uuid "b4ad0944-5514-4657-aec1-65cfc8089654")
+		)
+		(pin "12"
+			(uuid "67e32da4-2aa9-4069-8944-a5475365a53f")
+		)
+		(pin "7"
+			(uuid "a564c7bc-bf01-46b0-8b5b-240e67e27f6c")
+		)
+		(pin "11"
+			(uuid "b0cc799d-1794-47aa-b30a-e0992bbb1977")
+		)
+		(pin "1"
+			(uuid "ba427df7-ca83-4baf-8070-d8c4d46f2090")
+		)
+		(pin "2"
+			(uuid "92b45f32-df41-489c-b12c-3c23993f9e12")
+		)
+		(pin "3"
+			(uuid "77b2cd00-d8bf-41f4-aa62-d1252f4c182c")
+		)
+		(pin "4"
+			(uuid "b1d3f0ca-b436-4f62-be0e-168e26e37116")
+		)
+		(pin "5"
+			(uuid "b54fd1c9-3f52-41db-8837-96fc5f0e2d4a")
+		)
+		(pin "6"
+			(uuid "a3fa672d-ad4e-4b50-8ffe-572bc372accd")
+		)
+		(pin "8"
+			(uuid "69d6ad00-65e5-4a53-a038-586720707af8")
+		)
+		(pin "9"
+			(uuid "dc91f374-6460-4413-bef8-248692c08436")
+		)
+		(pin "10"
+			(uuid "971ea8d0-4200-48f7-802a-a1007e6dba30")
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2/1c91b7f1-4139-4282-b6e4-7c69a2878575/35383b9b-e79d-44f4-929b-c786dbbb92c6"
+					(reference "U7")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC00")
+		(at 78.74 52.07 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bfba791a-2cef-4d1a-8595-7752e2782157")
+		(property "Reference" "U2"
+			(at 85.09 50.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC00"
+			(at 85.09 53.3399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:CERDIP-14_W7.62mm_SideBrazed_LongPads_Socket"
+			(at 78.74 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
+			(at 78.74 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "quad 2-input NAND gate"
+			(at 78.74 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "13"
+			(uuid "27c4d0b3-20de-4ab1-89e1-a990b6741114")
+		)
+		(pin "14"
+			(uuid "1e85598d-c6f8-4fed-bd84-9d01401beffa")
+		)
+		(pin "12"
+			(uuid "67e32da4-2aa9-4069-8944-a5475365a540")
+		)
+		(pin "7"
+			(uuid "806efcb1-0255-4450-9e17-77d6c71d7e0d")
+		)
+		(pin "11"
+			(uuid "b0cc799d-1794-47aa-b30a-e0992bbb1978")
+		)
+		(pin "1"
+			(uuid "ba427df7-ca83-4baf-8070-d8c4d46f2091")
+		)
+		(pin "2"
+			(uuid "92b45f32-df41-489c-b12c-3c23993f9e13")
+		)
+		(pin "3"
+			(uuid "77b2cd00-d8bf-41f4-aa62-d1252f4c182d")
+		)
+		(pin "4"
+			(uuid "b1d3f0ca-b436-4f62-be0e-168e26e37117")
+		)
+		(pin "5"
+			(uuid "b54fd1c9-3f52-41db-8837-96fc5f0e2d4b")
+		)
+		(pin "6"
+			(uuid "a3fa672d-ad4e-4b50-8ffe-572bc372acce")
+		)
+		(pin "8"
+			(uuid "69d6ad00-65e5-4a53-a038-586720707af9")
+		)
+		(pin "9"
+			(uuid "dc91f374-6460-4413-bef8-248692c08437")
+		)
+		(pin "10"
+			(uuid "971ea8d0-4200-48f7-802a-a1007e6dba31")
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2/1c91b7f1-4139-4282-b6e4-7c69a2878575/35383b9b-e79d-44f4-929b-c786dbbb92c6"
+					(reference "U2")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC00")
+		(at 78.74 160.02 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c02918d4-72f6-4823-9463-c7a923d5ab65")
+		(property "Reference" "U14"
+			(at 85.09 158.7499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC00"
+			(at 85.09 161.2899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:CERDIP-14_W7.62mm_SideBrazed_LongPads_Socket"
+			(at 78.74 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
+			(at 78.74 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "quad 2-input NAND gate"
+			(at 78.74 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "13"
+			(uuid "27c4d0b3-20de-4ab1-89e1-a990b6741115")
+		)
+		(pin "14"
+			(uuid "e4ce0610-e0d8-42fc-90f1-04814dc075ea")
+		)
+		(pin "12"
+			(uuid "67e32da4-2aa9-4069-8944-a5475365a541")
+		)
+		(pin "7"
+			(uuid "e9f530ab-af67-422d-9fd1-1424220d042e")
+		)
+		(pin "11"
+			(uuid "b0cc799d-1794-47aa-b30a-e0992bbb1979")
+		)
+		(pin "1"
+			(uuid "ba427df7-ca83-4baf-8070-d8c4d46f2092")
+		)
+		(pin "2"
+			(uuid "92b45f32-df41-489c-b12c-3c23993f9e14")
+		)
+		(pin "3"
+			(uuid "77b2cd00-d8bf-41f4-aa62-d1252f4c182e")
+		)
+		(pin "4"
+			(uuid "b1d3f0ca-b436-4f62-be0e-168e26e37118")
+		)
+		(pin "5"
+			(uuid "b54fd1c9-3f52-41db-8837-96fc5f0e2d4c")
+		)
+		(pin "6"
+			(uuid "a3fa672d-ad4e-4b50-8ffe-572bc372accf")
+		)
+		(pin "8"
+			(uuid "69d6ad00-65e5-4a53-a038-586720707afa")
+		)
+		(pin "9"
+			(uuid "dc91f374-6460-4413-bef8-248692c08438")
+		)
+		(pin "10"
+			(uuid "971ea8d0-4200-48f7-802a-a1007e6dba32")
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2/1c91b7f1-4139-4282-b6e4-7c69a2878575/35383b9b-e79d-44f4-929b-c786dbbb92c6"
+					(reference "U14")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC00")
+		(at 121.92 125.73 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c4b86004-520e-4c0c-9712-eabf50697268")
+		(property "Reference" "U12"
+			(at 128.27 124.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC00"
+			(at 128.27 126.9999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:CERDIP-14_W7.62mm_SideBrazed_LongPads_Socket"
+			(at 121.92 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
+			(at 121.92 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "quad 2-input NAND gate"
+			(at 121.92 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "13"
+			(uuid "27c4d0b3-20de-4ab1-89e1-a990b6741116")
+		)
+		(pin "14"
+			(uuid "60c4cd60-2ca9-4f1c-b23b-89523ec8c511")
+		)
+		(pin "12"
+			(uuid "67e32da4-2aa9-4069-8944-a5475365a542")
+		)
+		(pin "7"
+			(uuid "8d1981b6-4166-4838-b559-2d8b9c84a51b")
+		)
+		(pin "11"
+			(uuid "b0cc799d-1794-47aa-b30a-e0992bbb197a")
+		)
+		(pin "1"
+			(uuid "ba427df7-ca83-4baf-8070-d8c4d46f2093")
+		)
+		(pin "2"
+			(uuid "92b45f32-df41-489c-b12c-3c23993f9e15")
+		)
+		(pin "3"
+			(uuid "77b2cd00-d8bf-41f4-aa62-d1252f4c182f")
+		)
+		(pin "4"
+			(uuid "b1d3f0ca-b436-4f62-be0e-168e26e37119")
+		)
+		(pin "5"
+			(uuid "b54fd1c9-3f52-41db-8837-96fc5f0e2d4d")
+		)
+		(pin "6"
+			(uuid "a3fa672d-ad4e-4b50-8ffe-572bc372acd0")
+		)
+		(pin "8"
+			(uuid "69d6ad00-65e5-4a53-a038-586720707afb")
+		)
+		(pin "9"
+			(uuid "dc91f374-6460-4413-bef8-248692c08439")
+		)
+		(pin "10"
+			(uuid "971ea8d0-4200-48f7-802a-a1007e6dba33")
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2/1c91b7f1-4139-4282-b6e4-7c69a2878575/35383b9b-e79d-44f4-929b-c786dbbb92c6"
+					(reference "U12")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC00")
+		(at 100.33 52.07 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "deaf86e1-270e-476a-ab17-8414202128fd")
+		(property "Reference" "U3"
+			(at 106.68 50.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC00"
+			(at 106.68 53.3399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:CERDIP-14_W7.62mm_SideBrazed_LongPads_Socket"
+			(at 100.33 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
+			(at 100.33 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "quad 2-input NAND gate"
+			(at 100.33 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "13"
+			(uuid "27c4d0b3-20de-4ab1-89e1-a990b6741117")
+		)
+		(pin "14"
+			(uuid "7606d939-87c4-4f92-871e-aa87979362bb")
+		)
+		(pin "12"
+			(uuid "67e32da4-2aa9-4069-8944-a5475365a543")
+		)
+		(pin "7"
+			(uuid "795e92e8-6140-48b8-a1e7-149d59fada3c")
+		)
+		(pin "11"
+			(uuid "b0cc799d-1794-47aa-b30a-e0992bbb197b")
+		)
+		(pin "1"
+			(uuid "ba427df7-ca83-4baf-8070-d8c4d46f2094")
+		)
+		(pin "2"
+			(uuid "92b45f32-df41-489c-b12c-3c23993f9e16")
+		)
+		(pin "3"
+			(uuid "77b2cd00-d8bf-41f4-aa62-d1252f4c1830")
+		)
+		(pin "4"
+			(uuid "b1d3f0ca-b436-4f62-be0e-168e26e3711a")
+		)
+		(pin "5"
+			(uuid "b54fd1c9-3f52-41db-8837-96fc5f0e2d4e")
+		)
+		(pin "6"
+			(uuid "a3fa672d-ad4e-4b50-8ffe-572bc372acd1")
+		)
+		(pin "8"
+			(uuid "69d6ad00-65e5-4a53-a038-586720707afc")
+		)
+		(pin "9"
+			(uuid "dc91f374-6460-4413-bef8-248692c0843a")
+		)
+		(pin "10"
+			(uuid "971ea8d0-4200-48f7-802a-a1007e6dba34")
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2/1c91b7f1-4139-4282-b6e4-7c69a2878575/35383b9b-e79d-44f4-929b-c786dbbb92c6"
+					(reference "U3")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC00")
+		(at 55.88 91.44 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "deb4a587-739b-43cc-8fb3-2ce3adf0cc7c")
+		(property "Reference" "U5"
+			(at 62.23 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC00"
+			(at 62.23 92.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:CERDIP-14_W7.62mm_SideBrazed_LongPads_Socket"
+			(at 55.88 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
+			(at 55.88 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "quad 2-input NAND gate"
+			(at 55.88 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "13"
+			(uuid "27c4d0b3-20de-4ab1-89e1-a990b6741118")
+		)
+		(pin "14"
+			(uuid "ddecc652-2b5d-401d-ad33-356bd8c14965")
+		)
+		(pin "12"
+			(uuid "67e32da4-2aa9-4069-8944-a5475365a544")
+		)
+		(pin "7"
+			(uuid "8258c96f-333e-4c1f-8adf-4a5df100847e")
+		)
+		(pin "11"
+			(uuid "b0cc799d-1794-47aa-b30a-e0992bbb197c")
+		)
+		(pin "1"
+			(uuid "ba427df7-ca83-4baf-8070-d8c4d46f2095")
+		)
+		(pin "2"
+			(uuid "92b45f32-df41-489c-b12c-3c23993f9e17")
+		)
+		(pin "3"
+			(uuid "77b2cd00-d8bf-41f4-aa62-d1252f4c1831")
+		)
+		(pin "4"
+			(uuid "b1d3f0ca-b436-4f62-be0e-168e26e3711b")
+		)
+		(pin "5"
+			(uuid "b54fd1c9-3f52-41db-8837-96fc5f0e2d4f")
+		)
+		(pin "6"
+			(uuid "a3fa672d-ad4e-4b50-8ffe-572bc372acd2")
+		)
+		(pin "8"
+			(uuid "69d6ad00-65e5-4a53-a038-586720707afd")
+		)
+		(pin "9"
+			(uuid "dc91f374-6460-4413-bef8-248692c0843b")
+		)
+		(pin "10"
+			(uuid "971ea8d0-4200-48f7-802a-a1007e6dba35")
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2/1c91b7f1-4139-4282-b6e4-7c69a2878575/35383b9b-e79d-44f4-929b-c786dbbb92c6"
+					(reference "U5")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC00")
+		(at 55.88 160.02 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e2322d0b-f211-4fe8-b1ee-3cfdcd62317a")
+		(property "Reference" "U13"
+			(at 62.23 158.7499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC00"
+			(at 62.23 161.2899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:CERDIP-14_W7.62mm_SideBrazed_LongPads_Socket"
+			(at 55.88 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
+			(at 55.88 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "quad 2-input NAND gate"
+			(at 55.88 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "13"
+			(uuid "27c4d0b3-20de-4ab1-89e1-a990b6741119")
+		)
+		(pin "14"
+			(uuid "7c142f74-93f8-4351-9f57-99ae420d33b6")
+		)
+		(pin "12"
+			(uuid "67e32da4-2aa9-4069-8944-a5475365a545")
+		)
+		(pin "7"
+			(uuid "f105b8b1-2119-4d0b-9302-2dcdbdbadf13")
+		)
+		(pin "11"
+			(uuid "b0cc799d-1794-47aa-b30a-e0992bbb197d")
+		)
+		(pin "1"
+			(uuid "ba427df7-ca83-4baf-8070-d8c4d46f2096")
+		)
+		(pin "2"
+			(uuid "92b45f32-df41-489c-b12c-3c23993f9e18")
+		)
+		(pin "3"
+			(uuid "77b2cd00-d8bf-41f4-aa62-d1252f4c1832")
+		)
+		(pin "4"
+			(uuid "b1d3f0ca-b436-4f62-be0e-168e26e3711c")
+		)
+		(pin "5"
+			(uuid "b54fd1c9-3f52-41db-8837-96fc5f0e2d50")
+		)
+		(pin "6"
+			(uuid "a3fa672d-ad4e-4b50-8ffe-572bc372acd3")
+		)
+		(pin "8"
+			(uuid "69d6ad00-65e5-4a53-a038-586720707afe")
+		)
+		(pin "9"
+			(uuid "dc91f374-6460-4413-bef8-248692c0843c")
+		)
+		(pin "10"
+			(uuid "971ea8d0-4200-48f7-802a-a1007e6dba36")
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2/1c91b7f1-4139-4282-b6e4-7c69a2878575/35383b9b-e79d-44f4-929b-c786dbbb92c6"
+					(reference "U13")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC00")
+		(at 121.92 91.44 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e648e32b-717e-4139-a498-360e291542fa")
+		(property "Reference" "U11"
+			(at 128.27 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC00"
+			(at 128.27 92.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:CERDIP-14_W7.62mm_SideBrazed_LongPads_Socket"
+			(at 121.92 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
+			(at 121.92 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "quad 2-input NAND gate"
+			(at 121.92 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "13"
+			(uuid "27c4d0b3-20de-4ab1-89e1-a990b674111a")
+		)
+		(pin "14"
+			(uuid "ec1389de-380e-4bd5-8595-b44f60b82fee")
+		)
+		(pin "12"
+			(uuid "67e32da4-2aa9-4069-8944-a5475365a546")
+		)
+		(pin "7"
+			(uuid "e51c262b-06ea-47b7-80fb-02ba324f5997")
+		)
+		(pin "11"
+			(uuid "b0cc799d-1794-47aa-b30a-e0992bbb197e")
+		)
+		(pin "1"
+			(uuid "ba427df7-ca83-4baf-8070-d8c4d46f2097")
+		)
+		(pin "2"
+			(uuid "92b45f32-df41-489c-b12c-3c23993f9e19")
+		)
+		(pin "3"
+			(uuid "77b2cd00-d8bf-41f4-aa62-d1252f4c1833")
+		)
+		(pin "4"
+			(uuid "b1d3f0ca-b436-4f62-be0e-168e26e3711d")
+		)
+		(pin "5"
+			(uuid "b54fd1c9-3f52-41db-8837-96fc5f0e2d51")
+		)
+		(pin "6"
+			(uuid "a3fa672d-ad4e-4b50-8ffe-572bc372acd4")
+		)
+		(pin "8"
+			(uuid "69d6ad00-65e5-4a53-a038-586720707aff")
+		)
+		(pin "9"
+			(uuid "dc91f374-6460-4413-bef8-248692c0843d")
+		)
+		(pin "10"
+			(uuid "971ea8d0-4200-48f7-802a-a1007e6dba37")
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2/1c91b7f1-4139-4282-b6e4-7c69a2878575/35383b9b-e79d-44f4-929b-c786dbbb92c6"
+					(reference "U11")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74HC00")
+		(at 121.92 52.07 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fb433f97-c5c6-49d3-a45d-640f7a8c9cc1")
+		(property "Reference" "U4"
+			(at 128.27 50.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC00"
+			(at 128.27 53.3399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:CERDIP-14_W7.62mm_SideBrazed_LongPads_Socket"
+			(at 121.92 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
+			(at 121.92 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "quad 2-input NAND gate"
+			(at 121.92 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "13"
+			(uuid "27c4d0b3-20de-4ab1-89e1-a990b674111b")
+		)
+		(pin "14"
+			(uuid "5dcdcf6e-1e84-46b9-8d82-69b936ba730e")
+		)
+		(pin "12"
+			(uuid "67e32da4-2aa9-4069-8944-a5475365a547")
+		)
+		(pin "7"
+			(uuid "0c5ab424-8f29-4708-a5e0-07921052927d")
+		)
+		(pin "11"
+			(uuid "b0cc799d-1794-47aa-b30a-e0992bbb197f")
+		)
+		(pin "1"
+			(uuid "ba427df7-ca83-4baf-8070-d8c4d46f2098")
+		)
+		(pin "2"
+			(uuid "92b45f32-df41-489c-b12c-3c23993f9e1a")
+		)
+		(pin "3"
+			(uuid "77b2cd00-d8bf-41f4-aa62-d1252f4c1834")
+		)
+		(pin "4"
+			(uuid "b1d3f0ca-b436-4f62-be0e-168e26e3711e")
+		)
+		(pin "5"
+			(uuid "b54fd1c9-3f52-41db-8837-96fc5f0e2d52")
+		)
+		(pin "6"
+			(uuid "a3fa672d-ad4e-4b50-8ffe-572bc372acd5")
+		)
+		(pin "8"
+			(uuid "69d6ad00-65e5-4a53-a038-586720707b00")
+		)
+		(pin "9"
+			(uuid "dc91f374-6460-4413-bef8-248692c0843e")
+		)
+		(pin "10"
+			(uuid "971ea8d0-4200-48f7-802a-a1007e6dba38")
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2/1c91b7f1-4139-4282-b6e4-7c69a2878575/35383b9b-e79d-44f4-929b-c786dbbb92c6"
+					(reference "U4")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 227.33 93.98)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "396c6967-9319-4d79-ad34-dd812e485817")
+		(property "Sheetname" "FA3"
+			(at 227.33 93.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "FA.kicad_sch"
+			(at 227.33 107.2646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FA_A" input
+			(at 227.33 95.25 180)
+			(uuid "e4cce971-84a4-40fd-921a-4a4d5b8b4c74")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FA_B" input
+			(at 227.33 97.79 180)
+			(uuid "1b07d73c-9bce-4ca4-ab56-a0c1a8e54236")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FA_C" input
+			(at 240.03 105.41 0)
+			(uuid "967a02b0-1283-4af7-a5b8-92894500d76a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FA_CIN" input
+			(at 227.33 100.33 180)
+			(uuid "ddaca0dd-299a-4e18-a42b-bf5121abf723")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FA_S" input
+			(at 240.03 102.87 0)
+			(uuid "981ba7cb-4b48-4bd3-a2bd-403a7acc5799")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2/1c91b7f1-4139-4282-b6e4-7c69a2878575/35383b9b-e79d-44f4-929b-c786dbbb92c6"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 165.1 93.98)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5c42b1fd-1a99-44b3-847e-2c941b4f0a3f")
+		(property "Sheetname" "FA"
+			(at 165.1 93.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "FA.kicad_sch"
+			(at 165.1 107.2646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FA_A" input
+			(at 165.1 95.25 180)
+			(uuid "54ad81ad-d45c-4834-9702-de9a05fc28f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FA_B" input
+			(at 165.1 97.79 180)
+			(uuid "71bc0621-b79b-4298-bbc3-e24ef25fd153")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FA_C" input
+			(at 177.8 105.41 0)
+			(uuid "aed278f3-c185-4f8f-80a2-c65ffe56f7a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FA_CIN" input
+			(at 165.1 100.33 180)
+			(uuid "3c2862f6-9af2-4e5d-bc64-d8b5a5983209")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FA_S" input
+			(at 177.8 102.87 0)
+			(uuid "575661ab-71eb-472b-8146-9af240a50899")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2/1c91b7f1-4139-4282-b6e4-7c69a2878575/35383b9b-e79d-44f4-929b-c786dbbb92c6"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 209.55 93.98)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "71a82a8a-d9e7-4422-ba12-e484273e4440")
+		(property "Sheetname" "FA2"
+			(at 209.55 93.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "FA.kicad_sch"
+			(at 209.55 107.2646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FA_A" input
+			(at 209.55 95.25 180)
+			(uuid "38324d07-6de5-4f6a-8ef8-7449d87a04a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FA_B" input
+			(at 209.55 97.79 180)
+			(uuid "f1740c86-37b9-428f-a087-43ace987e5ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FA_C" input
+			(at 222.25 105.41 0)
+			(uuid "a590505b-561d-4652-8cb6-2883e56d30a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FA_CIN" input
+			(at 209.55 100.33 180)
+			(uuid "6f3d3787-14a4-4a5d-b795-43e27f43f37f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FA_S" input
+			(at 222.25 102.87 0)
+			(uuid "c2bc3e96-954d-4bde-9b00-a25cc3e44b15")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2/1c91b7f1-4139-4282-b6e4-7c69a2878575/35383b9b-e79d-44f4-929b-c786dbbb92c6"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 187.96 93.98)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f3d96413-d789-41a7-978f-1eda3a317b98")
+		(property "Sheetname" "FA1"
+			(at 187.96 93.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "FA.kicad_sch"
+			(at 187.96 107.2646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FA_A" input
+			(at 187.96 95.25 180)
+			(uuid "b1f4f100-b0c7-48d5-a11e-0eb443d76933")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FA_B" input
+			(at 187.96 97.79 180)
+			(uuid "ca13be2b-e9f0-41d1-b3f4-abe0829a7439")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FA_C" input
+			(at 200.66 105.41 0)
+			(uuid "a9234a77-48b7-485b-b1f9-4a8dd21f9e8b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FA_CIN" input
+			(at 187.96 100.33 180)
+			(uuid "93cc30d6-2c21-4385-8dc8-77497b329039")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FA_S" input
+			(at 200.66 102.87 0)
+			(uuid "4e9062e7-8ab6-454f-80d0-14f54c237b8d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ALUT"
+				(path "/4688c82a-fab5-4c07-8288-3af7011dddf2/1c91b7f1-4139-4282-b6e4-7c69a2878575/35383b9b-e79d-44f4-929b-c786dbbb92c6"
+					(page "7")
+				)
+			)
+		)
+	)
+)
